@@ -29,4 +29,5 @@ It allows users to submit complaints and view them in a dashboard.
 Shristy Singh
 
 ## Support
-If you like this project, please give it a star  on GitHub.
+
+
